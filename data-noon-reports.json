@@ -12145,6 +12145,13 @@
         "vesselId": "peppino",
         "date": "2026-12-09",
         "sea": "11 Weather Conditions (sea state / waves"
+      },
+      {
+        "isNoonReport": true,
+        "_loose": true,
+        "current": "Could you please check with the crew when the gyrosphere was last replaced (and the current running hours, if available)?",
+        "vesselId": "peppino",
+        "date": "2026-12-10"
       }
     ],
     "norrbotten": [
@@ -13860,14 +13867,32 @@
       {
         "isNoonReport": true,
         "type": "sea",
-        "speed": "7",
-        "wind": "EOSP: 09.12.2026 at 17:40 LT",
-        "sea": "ROB on arrival: MDO – 95.5 MT",
-        "current": "Bunkers lifted: Nil",
+        "speed": "0.0",
+        "wind": "SE / 2 KTS",
+        "sea": "W / 2 / 0.7 m",
+        "current": "N / 0.1 KTS",
         "vesselId": "norrbotten",
-        "date": "2026-12-10"
+        "date": "2026-12-10",
+        "voyageNo": "001",
+        "lat": "44-00.3N",
+        "lon": "010-00.4E",
+        "positionText": "44-00.3N / 010-00.4E",
+        "milesToGo": "2.7",
+        "consumption": {
+          "mgo": "0.6",
+          "fw": "3"
+        },
+        "bunkers": {
+          "fw": "54"
+        },
+        "cylinderOil": {
+          "daily": "0",
+          "rob": "2.6",
+          "unit": "L"
+        },
+        "etaText": "ETA Next Port: Awaiting orders"
       }
     ]
   },
-  "syncedAt": "2026-12-10T11:08:40.401Z"
+  "syncedAt": "2026-12-10T12:08:20.400Z"
 }
